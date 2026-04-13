@@ -1,0 +1,21 @@
+{
+   
+    "name": "Papon khan",
+    "email": "exmp@gmail.com",
+    "photo": "www.papon.png.com",
+    "role": "customar",
+    "password": "AbcDAV123",
+   "passwordConfirm": "AbcDAV123",
+    "phone": "01939096777",
+   "address": 
+    {
+     "street" : "korimganj",
+    "city" : "Dhaka",
+    "state" : "Kishoreganj",
+    "zipCode": "2310",
+    "country" : "Bangladesh"
+    }   
+   ,
+    "isVerified": true,
+    "active": true
+}

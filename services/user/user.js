@@ -31,3 +31,20 @@ export const userCreateService = async (user) => {
   const createdUser = await newUser.save();
   return createdUser;
 };
+
+export const userGetService = async (findData) => {
+  //const user = await User.findId(findData);
+  const user = await User.find().byActive();
+  return user;
+};
+
+export const userUpdateService = async (query, updatData) => {
+  console.log(query);
+  console.log(updatData);
+
+  const updatedDoc = await User.findByIdAndUpdate(query, updatData, {
+    returnDocument: "after",
+    runValidators: true,
+  });
+  return updatedDoc;
+};

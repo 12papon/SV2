@@ -16,7 +16,7 @@ app.use(
   }),
 );
 //all router
-app.use("/users", userRouter);
+app.use("/user", userRouter);
 //Global errorHandler
 app.use(globalError);
 //Server sTarting area

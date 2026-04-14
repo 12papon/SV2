@@ -79,6 +79,16 @@ const UserSchema = new mongoose.Schema(
   },
   { timestamps: true },
 );
+// UserSchema.pre(/^find/, async function () {
+//   this.find({ active: { $ne: false } });
+// });
+UserSchema.statics.findId = function (id) {
+  return this.findById(id);
+};
+
+UserSchema.query.byActive = function () {
+  return this.where("active").equals(true).select("+active");
+};
 
 const User = mongoose.model("User", UserSchema);
 
